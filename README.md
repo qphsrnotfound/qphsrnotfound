@@ -18,7 +18,7 @@ $when$ $i'm$ $overwhelmed$, $i$ $may$ $be$ $inattentive$, $so$ $if$ $i$ $miss$ $
 
 <details>
 <summary>$Interests$ !  </summary>
-$verity$ ; $hannibal$ ; $supernatural$ ; $s.t.a.l.k.e.r$ ; $metro$ ; $horror$ $mod's$ $minecraft$ , $portal$ ; $my$ $hero$ $academia$ ; $detroit$ : $become$ $human$ ; $max$ $payne$ ; $assassin`s$ $creed$ ; $farcry$ ; $bananabussquad$ ; $metal$ $gear$ ; $hazbinhotel$ ; $silent$ $hill$ ; $resident$ $evil$ : $4$ / $village$ ; $honkai$ $star$ $rail$ ; $genshin$ $impact$ ; $mcyt$ ( $dsmp$ , $qsmp$ , $msh2$ \ $3$ ; $5opka$ ) ; $bungou$ $stray$ $dogs$ ; $jujutsu$ $kaisen$ ; $bluelock$ ; $demon$ $slayer$ ; $patriotism$ $moriarty$ ; $danganronpa$ \ $danganronpa$ $online$ ; $ranfren$ ; $poison$ $bugs$ ; $mandela$ $catalogue$ ; $eddsworld$ ; $fnaf$ ; $ut$ ( $+$ $au$ ) ; $twitch$ $streamers$ ; $digital$ $circus$ ; $helluvaboss$ ; $squidgame$ ; $cookierun$ : $kingdom$ , $and$ $other$ ...
+$metalapocalypse$ ; $hannibal$ ; $supernatural$ ; $s.t.a.l.k.e.r$ ; $metro$ ; $horror$ $mod's$ $minecraft$ , $portal$ ; $my$ $hero$ $academia$ ; $detroit$ : $become$ $human$ ; $max$ $payne$ ; $assassin`s$ $creed$ ; $farcry$ ; $bananabussquad$ ; $postal$ ; $metal$ $gear$ ; $hazbinhotel$ ; $silent$ $hill$ ; $resident$ $evil$ : $4$ / $village$ ; $honkai$ $star$ $rail$ ; $genshin$ $impact$ ; $mcyt$ ( $dsmp$ , $qsmp$ , $msh2$ \ $3$ ; $5opka$ ) ; $bungou$ $stray$ $dogs$ ; $jujutsu$ $kaisen$ ; $bluelock$ ; $demon$ $slayer$ ; $patriotism$ $moriarty$ ; $danganronpa$ \ $danganronpa$ $online$ ; $ranfren$ ; $poison$ $bugs$ ; $mandela$ $catalogue$ ; $eddsworld$ ; $fnaf$ ; $ut$ ( $+$ $au$ ) ; $twitch$ $streamers$ ; $digital$ $circus$ ; $helluvaboss$ ; $squidgame$ ; $cookierun$ : $kingdom$ , $and$ $other$ ...
 </details>
 
 <details>
